@@ -1,25 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="lavender">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tarot for the Day</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Tarot for the Day</h1>
+  <div class="wrap">
+    <header class="panel">
+      <div class="topbar">
+        <div>
+          <div id="date"></div>
+          <div id="time"></div>
+        </div>
+        <div class="themes">
+          <button data-set="lavender" class="chip">Lavender</button>
+          <button data-set="crimson" class="chip">Crimson</button>
+        </div>
+      </div>
+      <h1>Tarot for the Day</h1>
+      <p class="sub">Hold a question in your mind, then choose your spread.</p>
+      <div class="draws">
+        <button data-count="1">Draw One</button>
+        <button data-count="2">Draw Two</button>
+        <button data-count="3">Draw Three</button>
+      </div>
+    </header>
 
-  <main>
-    <div id="card">
-      <span id="symbol">✦</span>
-      <span id="name">Your card</span>
-    </div>
+    <main id="spread"></main>
 
-    <section>
-      <p id="meaning">Take a breath, then draw a card.</p>
-      <button id="draw">Draw a card</button>
+    <section id="reading" class="panel" hidden>
+      <h2>Your Reading, Woven Together</h2>
+      <div id="story"></div>
     </section>
-  </main>
+
+    <div class="daily">
+      <section class="panel">
+        <h2>Quote of the Day</h2>
+        <p id="quote"></p>
+      </section>
+      <section class="panel">
+        <h2>Manifestation Corner</h2>
+        <p id="manifest"></p>
+      </section>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
